@@ -1,0 +1,172 @@
+negara,negara_bagian,kota,nama_rumah_sakit,akreditasi_jci
+China,Beijing,Beijing,China-Japan Friendship Hospital,-
+China,Shanghai,Shanghai,Ruijin Hospital,-
+China,Shanghai,Shanghai,Renji Hospital,-
+China,Shanghai,Shanghai,Shanghai East International Medical Center,-
+China,Shanghai,Shanghai,Shanghai Children's Medical Center,-
+China,Shanghai,Shanghai,Xinhua Hospital,-
+China,Shanghai,Shanghai,Shanghai Parkway Health,-
+China,Guangdong,Guangzhou,First Affiliated Hospital of Sun Yat-sen University,-
+China,Guangdong,Guangzhou,Guangzhou United Family Hospital,-
+China,Guangdong,Shenzhen,University of Hong Kong-Shenzhen Hospital,-
+China,Sichuan,Chengdu,West China Hospital,-
+China,Hainan,Qionghai (Boao),Boao Super Hospital,-
+China,Hainan,Qionghai (Boao),Ruijin Hainan Hospital (Boao Research Hospital),-
+China,Hainan,Qionghai (Boao),Ciming Boao International Hospital,-
+China,Guangdong,Shenzhen,Peking University Shenzhen Hospital,-
+China,Beijing,Beijing,Peking Union Medical College Hospital (PUMCH),Ya
+China,Beijing,Beijing,Beijing United Family Hospital,Ya
+China,Beijing,Beijing,Beijing Anzhen Hospital,Ya
+China,Shanghai,Shanghai,Huashan Hospital,-
+China,Hainan,Qionghai (Boao),Bo'ao United Family Medical Center,-
+India,Maharshtra,Mumbai,Kokilaben Dhirubhai Ambani Hospital,Ya
+India,Haryana,New Delhi,Max Healthcare,Ya
+India,Haryana,Gurugram,Fortis Healthcare,Ya
+India,Haryana,Gurugram,Medanta The Medicity,Ya
+India,Tamil Nadu,Chennai,Apollo Hospital,Ya
+Jepang,Aichi,Toyoake,Fujita Health University Hospital,-
+Jepang,Chiba,Kamogawa,Kameda Medical Center,-
+Jepang,Chiba,Kashiwa,National Cancer Center Hospital East,-
+Jepang,Osaka,Suita,Osaka University Hospital,-
+Jepang,Kyoto,Kyoto,Kyoto University Hospital,-
+Jepang,Miyagi,Sendai,Sendai Kousei Hospital,-
+Jepang,Tokyo,Chuo,St. Luke's International Hospital,Ya
+Jepang,Fukuoka,Fukuoka,Fukuoka Kinen Hospital,-
+Jepang,Ibaraki,Tsukuba,University of Tsukuba Hospital,-
+Jepang,Tokyo,Minato,Toranomon Hospital,-
+Jepang,Tokyo,Shinjuku,Keio University Hospital,-
+Jepang,Tokyo,Shinjuku,National Center for Global Health and Medicine (NCGM) Center Hospital,-
+Jepang,Tokyo,Bunkyo,Juntendo University Hospital,-
+Jepang,Tokyo,Bunkyo,University of Tokyo Hospital,-
+Jerman,Berlin,Berlin,Helios Klinikum Berlin-Buch,-
+Jerman,Hamburg,Hamburg,Asklepios Klinik Altona,-
+Jerman,Berlin,Berlin,Charite Universitatsmedizin Berlin,-
+Jerman,Hamburg,Hamburg,Asklepios Klinik Barmbek,-
+Jerman,Bayern,Bad Abbach,Asklepios Klinik Bad Abbach,-
+Jerman,Bayern,Munchen,Klinikum rechts der Isar (TUM),-
+Jerman,Bayern,Tubingen,LMU Klinikum Munchen,-
+Korea Selatan,Incheon,Incheon,Inha University Hospital,-
+Korea Selatan,Seoul,Seoul,Asan Medical Center,-
+Korea Selatan,Seoul,Seoul,Samsung Medical Center,-
+Korea Selatan,Seoul,Seoul,Seoul National University Hospital,-
+Korea Selatan,Seoul,Seoul,Severance Hospital,Ya
+Korea Selatan,Seoul,Seoul,Gangnam Severance Hospital,-
+Korea Selatan,Seoul,Seoul,Kangbuk Samsung Hospital,-
+Korea Selatan,Seoul,Seoul,Korea University Anam Hospital,-
+Korea Selatan,Seoul,Seoul,Kyung Hee University Hospital at Gangdong,-
+Korea Selatan,Seoul,Seoul,Kyung Hee University Medical Center,-
+Korea Selatan,Seoul,Seoul,Chung-Ang University Hospital,-
+Korea Selatan,Seoul,Seoul,Soonchunhyang University Seoul Hospital,-
+Korea Selatan,Seoul,Seoul,Seoul St. Mary's Hospital,-
+Korea Selatan,Seoul,Seoul,Banobagi Plastic Surgery,-
+Korea Selatan,Seoul,Seoul,ID Hospital,-
+Korea Selatan,Seoul,Seoul,JK Plastic Surgery Center,-
+Korea Selatan,Gyeonggi,Seongnam,Seoul National University Bundang Hospital,-
+Korea Selatan,Gyeonggi,Suwon,Ajou University Hospital,-
+Korea Selatan,Incheon,Incheon,Gachon University Gil Medical Center,-
+Korea Selatan,Gwangju,Gwangju,Chonnam National University Hospital,-
+Malaysia,Wilayah Persekutuan Kuala Lumpur,Kuala Lumpur,Pantai Hospital Kuala Lumpur,Ya
+Malaysia,Wilayah Persekutuan Kuala Lumpur,Kuala Lumpur,UM Specialist Centre,-
+Malaysia,Wilayah Persekutuan Kuala Lumpur,Kuala Lumpur,Cardiac Vascular Sentral Kuala Lumpur,-
+Malaysia,Wilayah Persekutuan Kuala Lumpur,Kuala Lumpur,Institut Jantung Negara,Ya
+Malaysia,Wilayah Persekutuan Kuala Lumpur,Kuala Lumpur,Prince Court Medical Centre,Ya
+Malaysia,Wilayah Persekutuan Kuala Lumpur,Kuala Lumpur,Gleneagles Hospital Kuala Lumpur,Ya
+Malaysia,Sabah,Kota Kinabalu,Gleneagles Hospital Kota Kinabalu,Ya
+Malaysia,Sarawak,Miri,Borneo Medical Centre Miri,-
+Malaysia,Sarawak,Kuching,Normah Medical Specialist Centre,-
+Malaysia,Sarawak,Kuching,Kuching Specialist Hospital,-
+Malaysia,Johor,Masai,Regency Specialist Hospital,Ya
+Malaysia,Johor,Iskandar Puteri,Gleneagles Hospital Johor,Ya
+Malaysia,Johor,Johor Bahru,Puteri Specialist Hospital,-
+Malaysia,Johor,Johor Bahru,KPJ Johor Specialist Hospital,-
+Malaysia,Melaka,Melaka,Pantai Hospital Melaka,-
+Malaysia,Melaka,Melaka,Mahkota Medical Centre,Ya
+Malaysia,Pulau Pinang,Bukit Mertajam,KPJ Penang Specialist Hospital,Ya
+Malaysia,Pulau Pinang,George Town,Sunway Medical Centre Penang,-
+Malaysia,Pulau Pinang,George Town,Pantai Hospital Penang,-
+Malaysia,Pulau Pinang,George Town,Loh Guan Lye Specialists Centre,-
+Malaysia,Pulau Pinang,George Town,Penang Adventist Hospital,Ya
+Malaysia,Pulau Pinang,George Town,Island Hospital,Ya
+Malaysia,Pulau Pinang,George Town,Gleneagles Hospital Penang,Ya
+Malaysia,Negeri Sembilan,Nilai,Aurelius Hospital Nilai,-
+Malaysia,Selangor,Shah Alam,MSU Medical Centre,-
+Malaysia,Selangor,Klang,KPJ Klang Specialist Hospital,-
+Malaysia,Selangor,Petaling Jaya,Thomson Hospital Kota Damansara,-
+Malaysia,Selangor,Petaling Jaya,Beacon Hospital,-
+Malaysia,Selangor,Petaling Jaya,Sunway Medical Centre Damansara,-
+Malaysia,Selangor,Subang Jaya,Subang Jaya Medical Centre,Ya
+Malaysia,Selangor,Subang Jaya,Sunway Medical Centre,Ya
+Malaysia,Selangor,Ampang,KPJ Ampang Puteri Specialist Hospital,Ya
+Malaysia,Selangor,Tidak diverifikasi,Alpha IVF & Women's Specialists Centre,-
+Malaysia,Wilayah Persekutuan Kuala Lumpur,Kuala Lumpur,Damansara Specialist Hospital 2,-
+Malaysia,Wilayah Persekutuan Kuala Lumpur,Kuala Lumpur,KPJ Tawakkal KL Specialist Hospital,-
+Meksiko,Quintana Roo,Cancun,Hospital Galenia,-
+Meksiko,Baja California,Tijuana,NewCity Medical Plaza,-
+Meksiko,Baja California,Rosarito,Sanoviv Medical Institute,Ya
+Meksiko,Ciudad de Mexico,Mexico City,Medica Sur,Ya
+Meksiko,Jalisco,Mexico City,Jaringan Hospital Angeles,Ya
+Mesir,Kairo,Heliopolis,Cleopatra Hospital,-
+Mesir,Giza,6th October City,Dar Al Fouad Hospital,Ya
+Mesir,Kairo,Maadi,As-Salam International Hospital,Ya
+Mesir,Kairo,Kairo,Saudi German Hospital Cairo,Ya
+Mesir,Kairo,Maadi,Nile Badrawi Hospital,-
+Mesir,Alexandria,Alexandria,Andalusia Hospital Alexandria (Shalalat),Ya
+Mesir,Alexandria,Alexandria,Saudi German Hospital Alexandria,-
+Mesir,Luxor,Luxor,Luxor International Hospital,-
+Mesir,Aswan,Aswan,Aswan Heart Centre,-
+Mesir,Sinai Selatan,Sharm El Sheikh,Sharm El Sheikh International Hospital,-
+Mesir,Laut Merah,El Gouna,El Gouna Hospital,-
+Singapura,Singapura,Orchard,Mount Elizabeth Hospital,Ya
+Singapura,Singapura,Marine Parade,Parkway East Hospital,Ya
+Singapura,Singapura,Tanglin,Gleneagles Hospital,Ya
+Singapura,Singapura,Novena,Mount Elizabeth Novena,Ya
+Swiss,Zurich,Zurich,Klinik Hirslanden Zurich,-
+Swiss,Basel Stadt,Basel,Claraspital,-
+Swiss,Geneve,Chene Bougeries,Hirslanden Clinique des Grangettes,-
+Swiss,Geneve,Meyrin,Hospital de la Tour,-
+Swiss,Bern,Bern,Lindenhofspital,-
+Swiss,Aargau,Aarau,Hirslanden Klinik Aarau,-
+Swiss,Vaud,Genolier,Clinique de Genolier,-
+Swiss,Vaud,Lausanne,Centre hospitalier universitaire vaudois (CHUV),-
+Swiss,Zurich,Zurich,Balgrist University Hospital,-
+Swiss,Zurich,Zurich,Schulthess Klinik,-
+Swiss,Zurich,Zurich,Hirslanden Klinik im Park,-
+Thailand,Bangkok,Bangkok,Chaophya Hospital,Ya
+Thailand,Bangkok,Bangkok,Vejthani International Hospital,Ya
+Thailand,Bangkok,Bangkok,Samitivej Sukhumvit Hospital,Ya
+Thailand,Bangkok,Bangkok,Bumrungrad International Hospital,Ya
+Thailand,Chiang Mai,Chiang Mai,Chiangmai Ram Hospital,Ya
+Thailand,Bangkok,Bangkok,Praram 9 Hospital,Ya
+Thailand,Bangkok,Bangkok,Bangkok Hospital (BDMS),Ya
+Thailand,Bangkok,Bangkok,BNH Hospital,Ya
+Thailand,Phuket,Phuket,Bangkok Hospital Phuket,Ya
+Thailand,Samut Prakan,Samut Prakan,Sikarin Hospital,Ya
+Thailand,Bangkok,Bangkok,Ramkhamhaeng Hospital,Ya
+Turki,Istanbul,Istanbul,Acibadem Atakent Hospital,Ya
+Turki,Istanbul,Istanbul,Acibadem Altunizade Hospital,Ya
+Turki,Istanbul,Istanbul,Acibadem Maslak Hospital,Ya
+Turki,Mugla,Fethiye,Lokman Hekim Esnaf Hospital,-
+Turki,Aydin,Soke / Kusadasi / Didim,Egemed Hospital,-
+Turki,Mugla,Bodrum,American Hospital Bodrum,-
+Turki,Kocaeli,Izmit,Anadolu Medical Center (Anadolu Saglik Merkezi),Ya
+Turki,Bursa,Bursa,Acibadem Bursa Hospital,Ya
+Turki,Antalya,Antalya,Memorial Antalya Hospital,Ya
+Turki,Antalya,Antalya,Medical Park Antalya Hospital,-
+Turki,Adana,Adana,Medline Adana Hospital,Ya
+Turki,Adana,Adana,Acibadem Adana Hospital,Ya
+Turki,Izmir,Izmir,Gozde Izmir Hospital,-
+Turki,Izmir,Izmir,Medical Park Izmir Hospital,-
+Turki,Izmir,Izmir,Acibadem Kent Hospital,Ya
+Turki,Ankara,Ankara,Medicana International Ankara Hospital,-
+Turki,Ankara,Ankara,Hacettepe University Adult Hospital,Ya
+Turki,Ankara,Ankara,Guven Hospital,Ya
+Turki,Ankara,Ankara,Memorial Ankara Hospital,Ya
+Turki,Istanbul,Istanbul,Medical Park Goztepe Hospital,Ya
+Turki,Istanbul,Istanbul,Medical Park Bahcelievler Hospital,Ya
+Turki,Istanbul,Istanbul,Hisar Intercontinental Hospital,Ya
+Turki,Istanbul,Istanbul,Medipol Mega University Hospital,Ya
+Turki,Istanbul,Istanbul,Koc University Hospital,Ya
+Turki,Istanbul,Istanbul,Florence Nightingale Hospital (Sisli),Ya
+Turki,Istanbul,Istanbul,Memorial Bahcelievler Hospital,Ya
+Turki,Istanbul,Istanbul,Memorial Sisli Hospital,Ya
+Turki,Istanbul,Istanbul,American Hospital (Vehbi Koc Vakfi Amerikan Hastanesi),Ya

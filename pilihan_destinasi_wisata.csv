@@ -1,0 +1,169 @@
+negara,kota,destinasi_wisata,kategori
+China,Beijing,Tembok Besar China (Mutianyu),Sejarah dan warisan
+China,Boao,Boao Lecheng ,Spa dan wellness
+China,Sanya,Sanatorium pengobatan tradisional  pantai Sanya,Spa dan wellness
+China,Xi'an,Pasukan Terakota (Terracotta Warriors),Sejarah dan warisan
+China,Shanghai,French Concession,Belanja dan kuliner
+China,Shanghai,Taman Yu (Yu Garden),Budaya dan religi
+China,Shanghai,The Bund,Ikon kota
+China,Beijing,Istana Musim Panas (Summer Palace),Sejarah dan warisan
+China,Beijing,Kota Terlarang (Forbidden City),Sejarah dan warisan
+India,Agra,Taj Mahal ( Agra),Ikon kota
+India,Chennai,Government Museum Chennai,Museum Budaya Sejarah
+India,Chennai,Marina Beach,Wisata Alam
+India,Mumbai,Museum CSMVS,Museum Budaya Seni
+India,Mumbai,Marina Drive,Pantai pesisir
+India,New Delhi,Gerbang India,Monumen Nasional
+India,New Delhi,Kuil Teratai (Lotus Temple),Wisata Religi
+India,Agra,Makam Akbar,Wisata Sejarah
+India,Agra,Benteng Agra (Itmad-ud-Daula),Wisata Sejarah
+Jepang,Kawaguchiko,Gunung Fuji,Alam dan taman
+Jepang,Matsumoto,Kastil Matsumoto,Sejarah dan warisan
+Jepang,Kobe,Arima Onsen,Spa dan wellness
+Jepang,Beppu,Beppu Onsen,Spa dan wellness
+Jepang,Maniwa,Yubara Onsen,Spa dan wellness
+Jepang,Sapporo,Hokkaido,Alam dan taman
+Jepang,Tokyo,Ginza,Belanja dan kuliner
+Jepang,Kyoto,Kuil kuno dan upacara minum teh Kyoto,Budaya dan religi
+Jepang,Hakone,Onsen Hakone dan Danau Ashi,Spa dan wellness
+Jerman,Heidelberg,Kota Tua dan Kastil Heidelberg,Sejarah dan warisan
+Jerman,Pegunungan Alpen Bavaria,Bavarian Alps,Alam dan taman
+Jerman,Schwarzwald,Black Forest (Schwarzwald),Alam dan taman
+Jerman,Baden-Baden,Pemandian air panas dan spa Baden-Baden,Spa dan wellness
+Jerman,Schwangau,Kastil Neuschwanstein,Sejarah dan warisan
+Jerman,Munchen,Maximilianstrasse,Belanja dan kuliner
+Jerman,Munchen,Marienplatz,Ikon kota
+Jerman,Berlin,Museum Island (Museumsinsel),Museum
+Korea Selatan,Busan,Gamcheon Culture Village,Budaya dan religi
+Korea Selatan,Seoul,Gyeongbokgung Palace,Sejarah dan warisan
+Korea Selatan,Seoul,Changdeokgung Palace,Sejarah dan warisan
+Korea Selatan,Seoul,Bukchon Hanok Village,Sejarah dan warisan
+Korea Selatan,Seoul,Jogyesa Temple,Budaya dan religi
+Korea Selatan,Seoul,N Seoul Tower,Ikon kota
+Korea Selatan,Seoul,Myeong-dong,Belanja dan kuliner
+Korea Selatan,Seoul,Namdaemun Market,Belanja dan kuliner
+Korea Selatan,Seoul,COEX Mall dan Starfield Library (Gangnam),Belanja dan kuliner
+Korea Selatan,Seoul,Hangang Park (Taman Sungai Han),Alam dan taman
+Korea Selatan,Seoul,National Museum of Korea,Museum
+Korea Selatan,Busan,Haeundae Beach,Pulau dan pantai
+Korea Selatan,Busan,Haedong Yonggungsa Temple,Budaya dan religi
+Korea Selatan,Busan,Jagalchi Fish Market,Belanja dan kuliner
+Korea Selatan,Jeju,Pulau Jeju (Jeju Island),Pulau dan pantai
+Korea Selatan,Jeju,Hallasan National Park,Alam dan taman
+Korea Selatan,Seogwipo,Seongsan Ilchulbong,Alam dan taman
+Korea Selatan,Gyeongju,Bulguksa Temple,Budaya dan religi
+Korea Selatan,Gyeongju,National Gyeongju Museum,Museum
+Korea Selatan,Gyeongju,Daereungwon Tumuli Complex,Sejarah dan warisan
+Korea Selatan,Jeonju,Jeonju Hanok Village,Sejarah dan warisan
+Korea Selatan,Suwon,Hwaseong Fortress,Sejarah dan warisan
+Korea Selatan,Sokcho,Seoraksan National Park,Alam dan taman
+Korea Selatan,Gangneung,Pantai Gyeongpo,Pulau dan pantai
+Korea Selatan,Incheon,Songdo Central Park,Alam dan taman
+Korea Selatan,Daegu,Seomun Market,Belanja dan kuliner
+Malaysia,Kuching,Borneo Cultures Museum,Museum
+Malaysia,George Town,Clan Jetties,Sejarah dan warisan
+Malaysia,George Town,Kota Warisan UNESCO George Town (street art dan shophouse),Sejarah dan warisan
+Malaysia,Melaka,Taming Sari Tower,Ikon kota
+Malaysia,Melaka,Melaka Sultanate Palace Museum,Museum
+Malaysia,Melaka,Dutch Square dan Christ Church (Stadthuys),Sejarah dan warisan
+Malaysia,Melaka,Jonker Street,Belanja dan kuliner
+Malaysia,Melaka,Kota A Famosa,Sejarah dan warisan
+Malaysia,George Town,Penang Botanic Gardens,Alam dan taman
+Malaysia,George Town,Penang Hill,Alam dan taman
+Malaysia,Melaka,Baba Nyonya Heritage Museum,Museum
+Malaysia,Melaka,Museum Samudera,Museum
+Malaysia,Batu Caves,Batu Caves,Budaya dan religi
+Malaysia,Kuala Lumpur,Taman Tasik Perdana (Lake Gardens),Alam dan taman
+Malaysia,Kuala Lumpur,Dataran Merdeka (Merdeka Square),Sejarah dan warisan
+Malaysia,Kuala Lumpur,Central Market (Pasar Seni),Belanja dan kuliner
+Malaysia,Kuala Lumpur,Petaling Street (Chinatown),Belanja dan kuliner
+Malaysia,Kuala Lumpur,Masjid Negara (National Mosque of Malaysia),Budaya dan religi
+Malaysia,Kuala Lumpur,Petronas Twin Towers,Ikon kota
+Malaysia,Kuching,Kuching Waterfront,Alam dan taman
+Malaysia,Langkawi,Pulau Langkawi,Pulau dan pantai
+Malaysia,Pulau Perhentian,Kepulauan Perhentian,Pulau dan pantai
+Malaysia,Pulau Redang,Pulau Redang,Pulau dan pantai
+Malaysia,Cameron Highlands,Cameron Highlands,Alam dan taman
+Malaysia,Taman Negara,Taman Negara National Park,Alam dan taman
+Malaysia,George Town,Cheong Fatt Tze Mansion (Blue Mansion),Sejarah dan warisan
+Meksiko,Puerto Vallarta,Pulau Vallarta,Pantai Pesisir
+Meksiko,Cancun,Playa Delfines,Pantai Pesisir
+Meksiko,Cancun,Zona Arkeologi El Rey,Situs Purbakala
+Meksiko,Ensenada Baja California,Valle de Guadalupe,Perkebunan Anggur
+Meksiko,Rosarito,Pantai Rosarito,Pantai Pesisir
+Meksiko,Mexico City,Palonco (Reforma),Taman
+Meksiko,Ciudad Hidalgo,Los Azufres,Alam
+Meksiko,Mexico City,Taman Chapultepec,Hutan Kota
+Meksiko,Mexico City,Kawasan Roma (Condesa),Sejarah Arsitektur
+Mesir,Aswan,"Kuil Philae, Abu Simbel, dan Bendungan Aswan",Sejarah dan warisan
+Mesir,Giza,Piramida Giza dan Sphinx,Sejarah dan warisan
+Mesir,Giza,Grand Egyptian Museum,Museum
+Mesir,Farafra,Oasis Farafra dan Gurun Putih,Alam dan taman
+Mesir,Ain Sokhna,Mata air panas mineral Ain Sokhna,Spa dan wellness
+Mesir,Hurghada,Pantai Laut Merah Hurghada,Pantai dan laut
+Mesir,Sharm El Sheikh,Pantai Laut Merah Sharm El Sheikh,Pantai Pesisir
+Mesir,Siwa,Oasis Siwa (mata air mineral dan danau garam),Spa dan wellness
+Mesir,Luxor,Kuil dan situs arkeologi Luxor,Sejarah dan warisan
+Singapura,Balestier,Zhongshan Park,Taman
+Singapura,Downtown,Fort Canning Park,Taman
+Singapura,Marina Bay,The Helix Bridge,Jembatan Pejalan Kaki
+Singapura,Marina South,cloud forest,Observasi
+Singapura,Downtown,Merlion Park,Ikon Kota
+Singapura,Marine Parade,East Coast Park,Taman
+Singapura,Tanglin,Kebun Botani Singapura,Kebun Raya
+Singapura,Novena,Novena Park,Taman
+Singapura,Marine Parade,Marine Cove Playground,Taman Bermain
+Singapura,Orchard,ION Sky,Observasi
+Swiss,Montreux,Chacteau de Chillon,Sejarah dan warisan
+Swiss,Montreux,Promenade dan Kota Tua Montreux (Les Planches),Alam dan taman
+Swiss,Jenewa,Danau Jenewa (Lake Geneva),Alam dan taman
+Swiss,Bad Ragaz,Tamina Therme dan Grand Resort Bad Ragaz,Spa dan wellness
+Swiss,Weggis,Danau Lucerne (Gunung Rigi dan Pilatus),Alam dan taman
+Swiss,St. Moritz,Spa Badrutt's Palace,Spa dan wellness
+Thailand,Phuket,Pantai Patong,Pulau dan pantai
+Thailand,Phuket,Big Buddha Phuket,Budaya dan religi
+Thailand,Phuket,Tanjung Promthep,Alam dan taman
+Thailand,Chiang Mai,Wat Phra That Doi Suthep,Budaya dan religi
+Thailand,Chiang Mai,Chiang Mai Night Safari,Alam dan taman
+Thailand,Chiang Mai,Doi Inthanon,Alam dan taman
+Thailand,Pattaya,Pantai Pattaya,Pulau dan pantai
+Thailand,Pattaya,Sanctuary of Truth,Budaya dan religi
+Thailand,Ayutthaya,Kota Tua Ayutthaya (Warisan UNESCO),Sejarah dan warisan
+Thailand,Koh Samui,Pantai Chaweng,Pulau dan pantai
+Thailand,Krabi,Pantai Railay,Pulau dan pantai
+Thailand,Kanchanaburi,Jembatan Sungai Kwai,Sejarah dan warisan
+Thailand,Bangkok,Istana Raja Besar (Grand Palace) dan Wat Phra Kaew,Sejarah dan warisan
+Thailand,Bangkok,Wat Arun (Candra Abaya),Budaya dan religi
+Thailand,Bangkok,Wat Pho,Sejarah dan warisan
+Thailand,Bangkok,Pasar Chatuchak,Belanja dan kuliner
+Thailand,Bangkok,ICONSIAM,Belanja dan kuliner
+Thailand,Bangkok,Jalan Yaowarat (Kota Tua Tiongkok),Belanja dan kuliner
+Thailand,Bangkok,Jim Thompson House,Museum
+Thailand,Bangkok,Erawan Shrine (Ruang Ratchaprasong),Budaya dan religi
+Thailand,Phuket,Kota Tua Phuket,Sejarah dan warisan
+Turki,Izmir,Ephesus Ancient City (Selcuk),Sejarah dan warisan
+Turki,Izmir,Izmir Clock Tower,Ikon kota
+Turki,Antalya,Kaleici Old Town,Sejarah dan warisan
+Turki,Antalya,Aspendos Theatre,Sejarah dan warisan
+Turki,Antalya,Duden Waterfalls,Alam dan taman
+Turki,Nevsehir,Goreme Open-Air Museum,Sejarah dan warisan
+Turki,Nevsehir,Cappadocia (Goreme National Park),Alam
+Turki,Pamukkale (Denizli),Pamukkale Travertines,Alam dan taman
+Turki,Pamukkale (Denizli),Hierapolis Ancient City,Sejarah dan warisan
+Turki,Bursa,Grand Mosque of Bursa (Ulu Cami),Budaya dan religi
+Turki,Bursa,Cumalikizik Village,Sejarah dan warisan
+Turki,Konya,Mevlana Museum,Museum dan religi
+Turki,Canakkale,Troy Archaeological Site,Sejarah dan warisan
+Turki,Fethiye (Mugla),Oludeniz Beach,Pulau dan pantai
+Turki,Mugla,Bodrum Castle,Sejarah dan warisan
+Turki,Trabzon,Sumela Monastery,Budaya dan religi
+Turki,Sanliurfa,Gobeklitepe,Sejarah dan warisan
+Turki,Istanbul,Hagia Sophia,Sejarah dan warisan
+Turki,Istanbul,Topkapi Palace Museum,Museum dan sejarah
+Turki,Istanbul,Blue Mosque (Sultan Ahmed Mosque),Budaya dan religi
+Turki,Istanbul,Galata Tower,Ikon kota
+Turki,Istanbul,Basilica Cistern,Sejarah dan warisan
+Turki,Istanbul,Grand Bazaar,Belanja dan kuliner
+Turki,Istanbul,Dolmabahce Palace,Sejarah dan warisan
+Turki,Ankara,Anitkabir,Sejarah dan warisan
+Turki,Ankara,Museum of Anatolian Civilizations,Museum
